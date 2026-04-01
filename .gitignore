@@ -1,0 +1,12 @@
+# obsidian-project-navigator skill 本地設定保護
+# 防止 OBSIDIAN_CONFIG.local.md 被加入版本控制
+OBSIDIAN_CONFIG.local.md
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# pytest
+.pytest_cache/
+
